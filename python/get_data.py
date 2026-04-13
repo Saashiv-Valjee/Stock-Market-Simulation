@@ -65,7 +65,6 @@ def main():
     
     prices = download_prices(tickers)
     prices = clean_data(prices)
-    print("AAAAAAAAAAAAAAAAAAAAAAAA", DATA_PATH)
     save_data(prices, DATA_PATH, OUTPUT_FILE)
 
     print("\nPreview:")
